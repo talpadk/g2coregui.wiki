@@ -1,3 +1,3 @@
 Welcome to the g2coregui wiki!
 
-![](image/g2coreGUI.png)
+![A somewhat current image of the UI](images/g2coreGUI.png)
